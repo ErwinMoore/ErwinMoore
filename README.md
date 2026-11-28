@@ -24,6 +24,7 @@ U.S. Marine Corps veteran (10 years, Motor Transport Supervisor and Team Lead) t
 | TryHackMe | Offensive Security Intro | Web directory brute-force, hidden pages, beginner offensive security |
 | TryHackMe | The Concierge Knows Too Much (Hacker Holidays 2026, Day 1) | Beginner AI/LLM security, prompt injection, system-prompt leakage |
 | TryHackMe | Computer Types | Computer types and roles (laptops, desktops, workstations, servers, smartphones, tablets, IoT, embedded systems) |
+| TryHackMe | Client-Server Basics | Client-server model, DNS, ports, protocols, HTTP GET requests and responses |
 | TryHackMe | First Four badge | Four rooms completed in the first week of joining |
 
 ## Connect
