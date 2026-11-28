@@ -16,16 +16,18 @@ U.S. Marine Corps veteran (10 years, Motor Transport Supervisor and Team Lead) t
 
 ## Completed labs
 
-| Platform | Lab | Skills practiced |
-| --- | --- | --- |
-| Hack The Box Starting Point | Meow | Enumeration with Nmap, Telnet, weak credentials |
-| Hack The Box Starting Point | Fawn | Enumeration with Nmap, FTP, anonymous login |
-| TryHackMe | Introduction to Cyber Security (module) | Offensive and defensive security intro; careers in cyber |
-| TryHackMe | Offensive Security Intro | Web directory brute-force, hidden pages, beginner offensive security |
-| TryHackMe | The Concierge Knows Too Much (Hacker Holidays 2026, Day 1) | Beginner AI/LLM security, prompt injection, system-prompt leakage |
-| TryHackMe | Computer Types | Computer types and roles (laptops, desktops, workstations, servers, smartphones, tablets, IoT, embedded systems) |
-| TryHackMe | Client-Server Basics | Client-server model, DNS, ports, protocols, HTTP GET requests and responses |
-| TryHackMe | First Four badge | Four rooms completed in the first week of joining |
+Grouped by the official Hack The Box or TryHackMe path or module. Paths still in progress are marked as such; only the rooms listed here are finished.
+
+| Platform | Path or module | Lab | Skills practiced |
+| --- | --- | --- | --- |
+| Hack The Box | Starting Point (in progress) | Meow | Enumeration with Nmap, Telnet, weak credentials |
+| Hack The Box | Starting Point (in progress) | Fawn | Enumeration with Nmap, FTP, anonymous login |
+| TryHackMe | Introduction to Cyber Security (module, completed) | Introduction to Cyber Security (module) | Offensive and defensive security intro; careers in cyber |
+| TryHackMe | Introduction to Cyber Security (module, completed) | Offensive Security Intro | Web directory brute-force, hidden pages, beginner offensive security |
+| TryHackMe | Pre Security / Computer Fundamentals (in progress) | Computer Types | Computer types and roles (laptops, desktops, workstations, servers, smartphones, tablets, IoT, embedded systems) |
+| TryHackMe | Pre Security / Computer Fundamentals (in progress) | Client-Server Basics | Client-server model, DNS, ports, protocols, HTTP GET requests and responses |
+| TryHackMe | Hacker Holidays 2026 (in progress) | The Concierge Knows Too Much (Day 1) | Beginner AI/LLM security, prompt injection, system-prompt leakage |
+| TryHackMe | First Four badge | Four rooms completed in the first week of joining | |
 
 ## Connect
 
