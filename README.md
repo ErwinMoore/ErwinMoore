@@ -4,7 +4,7 @@ U.S. Marine Corps veteran (10 years, Motor Transport Supervisor and Team Lead) t
 
 - Studying cybersecurity at Atlanta Metropolitan State College
 - Studying for CompTIA Security+
-- Learning Linux (Linux Mint and Tails) and Java
+- Learning Linux (Omarchy as my daily OS; live USB practice with Linux Mint, Tails, Debian, and CachyOS) and Java
 - Practicing hands-on with Hack The Box and TryHackMe
 - Based in Stockbridge, GA
 
@@ -12,7 +12,7 @@ U.S. Marine Corps veteran (10 years, Motor Transport Supervisor and Team Lead) t
 
 - [Lab write-ups](labs/) - notes from every lab I complete: what I did, the tools I used, and what I learned
 - Java practice - coming soon
-- Linux notes - coming soon
+- [Linux notes](linux/) - live USB practice with Linux Mint, Tails, Debian, and CachyOS
 
 ## Completed labs
 
